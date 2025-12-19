@@ -1,0 +1,17 @@
+.navbar {
+  width: 800px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  &__item {
+    width: 100%;
+    background-color: gray;
+    text-align: center;
+    &:hover {
+      background-color: #989898;
+    }
+    &-active {
+      background-color: #363832;
+    }
+  }
+}
